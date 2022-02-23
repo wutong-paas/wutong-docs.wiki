@@ -1,0 +1,18 @@
+1. 开源如何进行，人员分工和研发流程
+
+> 1. github创建wutong-paas项目组；
+> 2. 创建开源项目
+
+![2022基础平台](https://user-images.githubusercontent.com/100248197/155261884-56f8f060-2731-4a74-99b4-03d345f00ee5.png)
+
+   | 项目名称 | 项目类型（公开/私有） |  描述 |
+   | --- | --- | --- |
+   | wutong |  公开 |  PaaS平台k8s组件项目，从goodrain/raingbond项目fork |
+   | wutong-console |  公开 |  PaaS平台控制面服务组件，兼容goodrain/raingbond-console项目 |
+   | wutong-ui |  公开 |  PaaS平台控制面服务前端项目，兼容goodrain/raingbond-ui项目 |
+   | operation |  私有 |  PaaS平台日常运维项目，PaaS平台国产化适配，运维工具开发 |
+   | pre-research |  私有 |  PaaS平台规划，架构设计和新技术预研项目 |
+   | wutong-docs|  公开 |  PaaS平台技术文档项目 |
+
+2. 里程碑目标和细化
+
